@@ -1,0 +1,12 @@
+{
+  "aktif": false,
+  "mesaj_tipi": "teknik_hata",
+  "mesaj": "",
+  "izinli_pcler": [
+    "SENAENGIN"
+  ],
+  "engelli_pcler": [],
+  "cevrimdisi_sinir_saat": 72,
+  "kontrol_araligi_sn": 45,
+  "guncelleme": "11.12.2026 19:56:57"
+}
