@@ -1,0 +1,120 @@
+{
+  "versiyon": 2,
+  "aciklama": "Foton İSG - Ekran Bazlı Eğitim Videoları (MP4)",
+  "videolar": {
+    "kontrol-paneli": {
+      "baslik": "Foton İSG Genel Tanıtım ve Kontrol Paneli",
+      "sure": "0:21",
+      "aciklama": "Ana ekran sayaçları, hızlı işlem kısayolları ve tehlike sınıfı dağılımı.",
+      "url": "https://SENIN-MP4-ADRESIN/kontrol-paneli.mp4"
+    },
+    "firma-listesi": {
+      "baslik": "Firma Listesi ve Hızlı Filtreleme",
+      "sure": "0:21",
+      "aciklama": "Firma arama, eksik atama filtreleri ve firma kartı düzenleme.",
+      "url": "https://SENIN-MP4-ADRESIN/firma-listesi.mp4"
+    },
+    "calisan-sayilari": {
+      "baslik": "Günlük Çalışan Sayıları Takibi",
+      "sure": "0:19",
+      "aciklama": "Ay bazında günlük çalışan artışı takibi ve Excel raporlama.",
+      "url": "https://SENIN-MP4-ADRESIN/calisan-sayilari.mp4"
+    },
+    "yeni-personel": {
+      "baslik": "Yeni Personel Girişleri",
+      "sure": "0:18",
+      "aciklama": "İşe yeni başlayan çalışanlar için hızlı EK-2 ve eğitim belgesi işlemleri.",
+      "url": "https://SENIN-MP4-ADRESIN/yeni-personel.mp4"
+    },
+    "isgkatip-aktarim": {
+      "baslik": "İSG-KÂTİP Entegre Aktarım ve Sözleşme PDF",
+      "sure": "0:23",
+      "aciklama": "Aktif sözleşmeleri çekme, önizleme ile aktarma ve firma PDF sözleşme indirme.",
+      "url": "https://SENIN-MP4-ADRESIN/isgkatip-aktarim.mp4"
+    },
+    "ek2-arsiv": {
+      "baslik": "EK-2 Sağlık Muayene ve Arşivi",
+      "sure": "0:31",
+      "aciklama": "Firma ve kişi seçerek EK-2 oluşturma, muayene bulguları ve arşiv takibi.",
+      "url": "https://SENIN-MP4-ADRESIN/ek2-arsiv.mp4"
+    },
+    "egitim-yonetimi": {
+      "baslik": "Eğitim Belgesi ve Sertifika Oluşturma",
+      "sure": "0:31",
+      "aciklama": "Eğitim konuları, katılımcı ekleme ve toplu sertifika üretimi.",
+      "url": "https://SENIN-MP4-ADRESIN/egitim-yonetimi.mp4"
+    },
+    "belge-yonetimi": {
+      "baslik": "İSG Belge Yönetimi ve Toplu Gönderim",
+      "sure": "0:31",
+      "aciklama": "Belgeleri toplu PDF yapma, WhatsApp kopyalama, e-posta gönderimi ve arşivleme.",
+      "url": "https://SENIN-MP4-ADRESIN/belge-yonetimi.mp4"
+    },
+    "risk-planlar": {
+      "baslik": "Risk Analizi (Klasik ve Yapay Zekâ Destekli)",
+      "sure": "0:30",
+      "aciklama": "Klasik, Yapay Zekâ L Tipi Matris ve Fine Kinney risk değerlendirmesi.",
+      "url": "https://SENIN-MP4-ADRESIN/risk-planlar.mp4"
+    },
+    "acil-durum-plani": {
+      "baslik": "Acil Durum Planı ve Prosedürler",
+      "sure": "0:17",
+      "aciklama": "Acil durum planı, yangın prosedürü ve sağlık güvenlik planı üretimi.",
+      "url": "https://SENIN-MP4-ADRESIN/acil-durum-plani.mp4"
+    },
+    "kkd-zimmet": {
+      "baslik": "KKD Zimmet Formu",
+      "sure": "0:20",
+      "aciklama": "Kişisel koruyucu donanım seçimi ve zimmet tutanağı çıktısı.",
+      "url": "https://SENIN-MP4-ADRESIN/kkd-zimmet.mp4"
+    },
+    "calisma-talimatlari": {
+      "baslik": "Çalışma Talimatları Kütüphanesi",
+      "sure": "0:20",
+      "aciklama": "Kategori bazlı hazır çalışma talimatları arama ve Word/PDF indirme.",
+      "url": "https://SENIN-MP4-ADRESIN/calisma-talimatlari.mp4"
+    },
+    "yillik-planlar": {
+      "baslik": "Yıllık Planlar ve Toplu Belge Oluşturma",
+      "sure": "0:20",
+      "aciklama": "Yıllık çalışma ve eğitim planı, değerlendirme raporu ve çoklu firma belge üretimi.",
+      "url": "https://SENIN-MP4-ADRESIN/yillik-planlar.mp4"
+    },
+    "saha-takvimi": {
+      "baslik": "Saha Takvimi ve Ziyaret Planlama",
+      "sure": "0:17",
+      "aciklama": "Aylık saha ziyaret randevuları ve uzman programı takibi.",
+      "url": "https://SENIN-MP4-ADRESIN/saha-takvimi.mp4"
+    },
+    "dakikalar": {
+      "baslik": "Personel Dakika ve Süre Takibi",
+      "sure": "0:21",
+      "aciklama": "Uzman ve hekim sürelerinin İSG-KÂTİP ile eşitlenmesi ve takibi.",
+      "url": "https://SENIN-MP4-ADRESIN/dakikalar.mp4"
+    },
+    "ek-hizmet-takibi": {
+      "baslik": "Ek Hizmet Takibi",
+      "sure": "0:15",
+      "aciklama": "Periyodik kontrol, ortam ölçümü ve ilave hizmetlerin kaydı ve takibi.",
+      "url": "https://SENIN-MP4-ADRESIN/ek-hizmet-takibi.mp4"
+    },
+    "nace-sorgulama": {
+      "baslik": "NACE Kodu ve Tehlike Sınıfı Sorgulama",
+      "sure": "0:26",
+      "aciklama": "NACE veya faaliyet adına göre tehlike sınıfı ve yasal yükümlülük tablosu.",
+      "url": "https://SENIN-MP4-ADRESIN/nace-sorgulama.mp4"
+    },
+    "sena-linklerim": {
+      "baslik": "Kurumsal Linkler ve Kısayollar",
+      "sure": "0:18",
+      "aciklama": "Sık kullanılan portallara hızlı erişim ve kısayol yönetimi.",
+      "url": "https://SENIN-MP4-ADRESIN/sena-linklerim.mp4"
+    },
+    "recete-yonetimi": {
+      "baslik": "Reçete Yönetimi ve e-Reçetem Kullanımı",
+      "sure": "0:55",
+      "aciklama": "Aktif talepleri görüntüleme, 15 gün kuralı, TC kopyalama ve WhatsApp bildirimi.",
+      "url": ""
+    }
+  }
+}
